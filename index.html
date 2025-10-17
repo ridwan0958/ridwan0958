@@ -1,0 +1,1959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Ridwan Islam - Public Health Researcher</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1A5276;
+            --secondary-color: #34495E;
+            --background-color: #F8F9FA;
+            --accent-color: #48C9B0;
+            --border-color: #D5DBDB;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Lora', serif;
+            color: var(--secondary-color);
+            background-color: var(--background-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Inter', sans-serif;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+            line-height: 1.1;
+        }
+        
+        h2 {
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            font-weight: 700;
+        }
+        
+        h3 {
+            font-size: clamp(1.25rem, 3vw, 1.75rem);
+            font-weight: 600;
+        }
+        
+        p {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Navigation */
+        nav {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+        
+        .nav-logo {
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+        }
+        
+        .nav-logo i {
+            margin-right: 0.5rem;
+            color: var(--accent-color);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 1.5rem;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--secondary-color);
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+        
+        .nav-links a.active {
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+        
+        .nav-links a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: var(--accent-color);
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 4rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(72, 201, 176, 0.1), rgba(26, 82, 118, 0.1));
+            z-index: -1;
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -50px;
+            left: -50px;
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(26, 82, 118, 0.1), rgba(72, 201, 176, 0.1));
+            z-index: -1;
+        }
+        
+        .hero-container {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+        
+        .hero-content {
+            flex: 1;
+        }
+        
+        .hero-image {
+            flex: 0 0 300px;
+            text-align: center;
+        }
+        
+        .profile-photo {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--accent-color);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .profile-photo:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+        
+        .intro-text {
+            margin-top: 1rem;
+            font-size: 1.125rem;
+            line-height: 1.7;
+            max-width: 600px;
+        }
+        
+        .highlight {
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+        
+        /* Key Links Section */
+        .key-links {
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        .key-links-container {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+        
+        .key-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: var(--secondary-color);
+            transition: transform 0.3s ease;
+            padding: 1rem;
+            border-radius: 8px;
+            background-color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            width: 120px;
+        }
+        
+        .key-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+        
+        .key-link i {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .key-link span {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+        
+        /* Featured Projects Section */
+        .featured-projects {
+            padding: 4rem 0;
+            background-color: white;
+            position: relative;
+        }
+        
+        .featured-projects::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+        }
+        
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .project-card {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .project-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+        }
+        
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .project-title {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            margin-top: auto;
+            transition: color 0.3s ease;
+        }
+        
+        .project-link:hover {
+            color: var(--primary-color);
+        }
+        
+        .project-link i {
+            margin-left: 0.5rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .project-link:hover i {
+            transform: translateX(3px);
+        }
+        
+        /* Call to Action Section */
+        .cta {
+            padding: 4rem 0;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(26, 82, 118, 0.05), rgba(72, 201, 176, 0.05));
+        }
+        
+        .cta-text {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.75rem 1.5rem;
+            background-color: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(72, 201, 176, 0.3);
+        }
+        
+        .btn:hover {
+            background-color: #3aa08a;
+            transform: translateY(-3px);
+            box-shadow: 0 7px 20px rgba(72, 201, 176, 0.4);
+        }
+        
+        .btn i {
+            margin-left: 0.5rem;
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+            box-shadow: none;
+        }
+        
+        .btn-secondary:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        .footer-content {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .hero-image {
+                margin-top: 2rem;
+            }
+            
+            .projects-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .key-links-container {
+                flex-wrap: wrap;
+            }
+            
+            .nav-links {
+                flex-direction: column;
+                align-items: flex-end;
+            }
+            
+            .nav-links li {
+                margin: 0.5rem 0;
+            }
+        }
+        
+        /* About Section Styles */
+        .about-section {
+            padding: 4rem 0;
+            background-color: white;
+        }
+        
+        .about-container {
+            display: grid;
+            grid-template-columns: 7fr 5fr;
+            gap: 3rem;
+        }
+        
+        .timeline {
+            position: relative;
+            margin-left: 2rem;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 3px;
+            background: linear-gradient(to bottom, var(--primary-color), var(--accent-color));
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 2.5rem;
+            margin-bottom: 2.5rem;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 0;
+            height: 18px;
+            width: 18px;
+            border-radius: 50%;
+            background-color: var(--accent-color);
+            border: 3px solid white;
+            box-shadow: 0 0 0 2px var(--border-color);
+        }
+        
+        .timeline-title {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 1.125rem;
+            color: var(--primary-color);
+        }
+        
+        .timeline-subtitle {
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 1rem;
+            color: var(--secondary-color);
+        }
+        
+        .timeline-date {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.875rem;
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-top: 0.25rem;
+            display: inline-block;
+            padding: 0.125rem 0.75rem;
+            background-color: rgba(72, 201, 176, 0.1);
+            border-radius: 20px;
+        }
+        
+        .about-section .section {
+            margin-bottom: 2.5rem;
+        }
+        
+        .about-section .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid var(--border-color);
+            position: relative;
+        }
+        
+        .about-section .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 60px;
+            height: 2px;
+            background-color: var(--accent-color);
+        }
+        
+        .list {
+            list-style-type: none;
+        }
+        
+        .list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .list li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.25rem;
+        }
+        
+        .sub-section {
+            margin-bottom: 1.5rem;
+        }
+        
+        .sub-section-title {
+            font-size: 1.125rem;
+            margin-bottom: 0.75rem;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+        }
+        
+        .sub-section-title i {
+            margin-right: 0.5rem;
+            color: var(--accent-color);
+        }
+        
+        .about-card {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .about-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--primary-color), var(--accent-color));
+        }
+        
+        .about-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .tag {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background-color: rgba(72, 201, 176, 0.1);
+            color: var(--accent-color);
+            border-radius: 20px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Projects Section Styles */
+        .projects-section {
+            padding: 4rem 0;
+            background-color: var(--background-color);
+        }
+        
+        .projects-section .project {
+            margin-bottom: 3rem;
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .projects-section .project:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+        }
+        
+        .projects-section .project-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: white;
+            padding: 1.5rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .projects-section .project-header::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+        }
+        
+        .projects-section .project-title {
+            color: white;
+            font-size: 1.75rem;
+            font-weight: 700;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .projects-section .project-content {
+            padding: 2rem;
+        }
+        
+        .projects-section .project-section {
+            margin-bottom: 2rem;
+        }
+        
+        .projects-section .project-section:last-child {
+            margin-bottom: 0;
+        }
+        
+        .projects-section .section-title {
+            display: flex;
+            align-items: center;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        
+        .projects-section .section-title::after {
+            display: none;
+        }
+        
+        .projects-section .section-title i {
+            margin-right: 0.75rem;
+            color: var(--accent-color);
+            font-size: 1.5rem;
+        }
+        
+        .projects-section .bullet-list {
+            list-style-type: none;
+        }
+        
+        .projects-section .bullet-list li {
+            position: relative;
+            padding-left: 1.75rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .projects-section .bullet-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.5rem;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: var(--accent-color);
+        }
+        
+        .projects-section .publication-link {
+            display: inline-flex;
+            align-items: center;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            margin-top: 0.5rem;
+            transition: color 0.3s ease;
+        }
+        
+        .projects-section .publication-link i {
+            font-size: 1rem;
+            margin-left: 0.5rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .projects-section .publication-link:hover {
+            color: var(--primary-color);
+        }
+        
+        .projects-section .publication-link:hover i {
+            transform: translateX(3px);
+        }
+        
+        .projects-section .external-link {
+            display: inline-flex;
+            align-items: center;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            background-color: rgba(26, 82, 118, 0.05);
+        }
+        
+        .projects-section .external-link:hover {
+            background-color: rgba(26, 82, 118, 0.1);
+            transform: translateX(5px);
+        }
+        
+        .projects-section .external-link i {
+            margin-left: 0.5rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .projects-section .external-link:hover i {
+            transform: translateX(3px);
+        }
+        
+        /* Publications Section Styles */
+        .publications-section {
+            padding: 4rem 0;
+            background-color: white;
+        }
+        
+        .publications-section .controls {
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        
+        .publications-section .search-container {
+            flex: 1;
+            min-width: 250px;
+            position: relative;
+        }
+        
+        .publications-section .search-input {
+            width: 100%;
+            padding: 0.75rem 1rem 0.75rem 2.5rem;
+            border: 1px solid var(--border-color);
+            border-radius: 50px;
+            font-family: 'Lora', serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .publications-section .search-input:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(72, 201, 176, 0.2);
+        }
+        
+        .publications-section .search-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--secondary-color);
+        }
+        
+        .publications-section .filter-container {
+            min-width: 150px;
+        }
+        
+        .publications-section .filter-select {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 50px;
+            font-family: 'Lora', serif;
+            font-size: 1rem;
+            background-color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .publications-section .filter-select:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(72, 201, 176, 0.2);
+        }
+        
+        .publications-section .publications-list {
+            margin-bottom: 3rem;
+        }
+        
+        .publications-section .publication-item {
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .publications-section .publication-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--primary-color), var(--accent-color));
+        }
+        
+        .publications-section .publication-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .publications-section .publication-title {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 1.125rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .publications-section .publication-authors {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            color: var(--secondary-color);
+            margin-bottom: 0.25rem;
+        }
+        
+        .publications-section .publication-journal {
+            font-style: italic;
+            margin-bottom: 0.75rem;
+            color: var(--secondary-color);
+        }
+        
+        .publications-section .publication-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 0.75rem;
+            flex-wrap: wrap;
+        }
+        
+        .publications-section .publication-link {
+            display: inline-flex;
+            align-items: center;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.875rem;
+            font-weight: 500;
+            padding: 0.375rem 0.75rem;
+            border-radius: 50px;
+            background-color: rgba(72, 201, 176, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .publications-section .publication-link:hover {
+            color: white;
+            background-color: var(--accent-color);
+            transform: translateY(-2px);
+        }
+        
+        .publications-section .publication-link i {
+            font-size: 0.875rem;
+            margin-right: 0.375rem;
+        }
+        
+        .publications-section .year-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background-color: var(--accent-color);
+            color: white;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.875rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 50px;
+        }
+        
+        .publications-section .peer-review {
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .publications-section .peer-review::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+        }
+        
+        .publications-section .journals-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+        
+        .publications-section .journal-item {
+            background-color: var(--background-color);
+            border: 1px solid var(--border-color);
+            border-radius: 50px;
+            padding: 0.5rem 0.75rem;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.875rem;
+            color: var(--secondary-color);
+            transition: all 0.3s ease;
+        }
+        
+        .publications-section .journal-item:hover {
+            background-color: var(--accent-color);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        /* Contact Section Styles */
+        .contact-section {
+            padding: 4rem 0;
+            background-color: var(--background-color);
+        }
+        
+        .contact-section .card {
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            height: 100%;
+        }
+        
+        .contact-section .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--primary-color), var(--accent-color));
+        }
+        
+        .contact-section .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .contact-section .card-title {
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid var(--border-color);
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-section .card-title i {
+            margin-right: 0.75rem;
+            color: var(--accent-color);
+        }
+        
+        .contact-section .card-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 60px;
+            height: 2px;
+            background-color: var(--accent-color);
+        }
+        
+        .contact-section .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            border-radius: 12px;
+            background-color: var(--background-color);
+            transition: all 0.3s ease;
+        }
+        
+        .contact-section .contact-item:hover {
+            background-color: rgba(72, 201, 176, 0.1);
+            transform: translateX(5px);
+        }
+        
+        .contact-section .contact-item i {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            margin-right: 1rem;
+            width: 30px;
+            text-align: center;
+        }
+        
+        .contact-section .contact-item a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .contact-section .contact-item a:hover {
+            color: var(--accent-color);
+        }
+        
+        /* Responsive for new sections */
+        @media (max-width: 768px) {
+            .about-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .publications-section .controls {
+                flex-direction: column;
+            }
+            
+            .publications-section .search-container, .publications-section .filter-container {
+                width: 100%;
+            }
+            
+            .publications-section .publication-links {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-microscope"></i>
+                <span>Md Ridwan Islam</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Featured Projects</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Md Ridwan Islam</h1>
+                <h2 class="text-2xl font-semibold text-gray-600">Assistant Scientist, Nutrition Research Division, icddr,b</h2>
+                <p class="intro-text">Public health researcher specializing in <span class="highlight">malnutrition</span>, <span class="highlight">diarrheal diseases</span>, and <span class="highlight">child health</span> with 8 years of experience at icddr,b. Currently focused on developing new treatments for malnutrition and diarrheal diseases.</p>
+            </div>
+            <div class="hero-image">
+                <img src="https://z-cdn-media.chatglm.cn/files/353ecb17-1619-4355-97f7-75aa59b5e809_Profile%20Image.jpeg?auth_key=1791785420-66f76d28e0a04738b382e1efe60fcb04-0-6e0cc04dc7542509a28c658eebabb620" alt="Md Ridwan Islam" class="profile-photo">
+            </div>
+        </div>
+    </section>
+    
+    <!-- Key Links Section -->
+    <section class="key-links">
+        <div class="container">
+            <div class="key-links-container">
+                <a href="https://scholar.google.com/citations?user=lRWPhiMAAAAJ&hl=en" class="key-link">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Google Scholar</span>
+                </a>
+                <a href="https://www.linkedin.com/in/md-ridwan-islam-b70b29b0/" class="key-link">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://www.researchgate.net/profile/Md-Islam-627" class="key-link">
+                    <i class="fas fa-flask"></i>
+                    <span>ResearchGate</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Featured Projects Section -->
+    <section class="featured-projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-container">
+                <div class="project-card">
+                    <h3 class="project-title">Tebipenem Pivoxil Trial</h3>
+                    <p>A randomized non-inferiority trial evaluating tebipenem pivoxil as an alternative to ceftriaxone for clinically non-responding children with shigellosis. This research addresses the growing challenge of antibiotic resistance in gram-negative bacteria.</p>
+                    <a href="#projects" class="project-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">Qualitative Study to assess Healthcare Providers' KAP on the management of SAM</h3>
+                    <p>The qualitative study aimed to assess the knowledge, attitude, and practice of healthcare providers concerning the facility-based management of children with SAM in Bangladesh.</p>
+                    <a href="#projects" class="project-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">CONSTELLATION Study</h3>
+                    <p>Bangladesh site investigator for this Gates Medical Research Institute funded project evaluating the effect of Bifidobacterium supplementation on weight gain in underweight infants.</p>
+                    <a href="#projects" class="project-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-container">
+                <!-- Left Column -->
+                <div class="left-column">
+                    <!-- Work Experience Section -->
+                    <div class="section">
+                        <h3 class="section-title">Work Experience</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-title">Assistant Scientist</div>
+                                <div class="timeline-subtitle">Nutrition Research Division, icddr,b</div>
+                                <div class="timeline-date">2024 – Present</div>
+                                <p>Leading research on severe acute malnutrition, diarrheal diseases, and gut microbiota in children. Managing clinical trials and supervising research assistants in the implementation of nutrition interventions.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-title">Research Investigator</div>
+                                <div class="timeline-subtitle">Nutrition Research Division, icddr,b</div>
+                                <div class="timeline-date">2022 – 2024</div>
+                                <p>Conducted research on probiotic and prebiotic interventions for malnourished infants. Served as Co-Investigator for the Gates Medical Research Institute funded CONSTELLATION Study.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-title">Study Physician</div>
+                                <div class="timeline-subtitle">Nutrition and Clinical Services Division, icddr,b</div>
+                                <div class="timeline-date">2019 – 2022</div>
+                                <p>Provided clinical care to patients with diarrheal diseases and malnutrition. Actively involved in research and published multiple papers in international peer-reviewed journals.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-title">Project Research Physician</div>
+                                <div class="timeline-subtitle">Nutrition and Clinical Services Division, icddr,b</div>
+                                <div class="timeline-date">2018 – 2019</div>
+                                <p>Worked in the SYNERGIE trial investigating the role of probiotic and prebiotic intervention in nutritional recovery among young infants.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-title">Clinical Fellow</div>
+                                <div class="timeline-subtitle">Dhaka Hospital, icddr,b</div>
+                                <div class="timeline-date">2016 – 2018</div>
+                                <p>Gained clinical experience in the management of children suffering from malnutrition, diarrheal diseases, and infectious illnesses.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-title">Honorary Medical Officer</div>
+                                <div class="timeline-subtitle">Dhaka Medical College Hospital, Dhaka</div>
+                                <div class="timeline-date">2015</div>
+                                <p>Provided medical care in one of Bangladesh's premier medical institutions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Education Section -->
+                    <div class="section">
+                        <h3 class="section-title">Education</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-title">Master of Public Health</div>
+                                <div class="timeline-subtitle">North South University, Dhaka, Bangladesh</div>
+                                <div class="timeline-date">Aug 2021</div>
+                                <p>Specialization in Epidemiology</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-title">Bachelor of Medicine & Bachelor of Surgery</div>
+                                <div class="timeline-subtitle">Holy Family Red Crescent Medical College, University of Dhaka, Bangladesh</div>
+                                <div class="timeline-date">May 2013</div>
+                                <p>Medical degree with comprehensive clinical training</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column -->
+                <div class="right-column">
+                    <!-- Research Interests -->
+                    <div class="about-card">
+                        <h3 class="section-title">Research Interests</h3>
+                        <div class="flex flex-wrap">
+                            <span class="tag">Malnutrition</span>
+                            <span class="tag">Diarrheal Diseases</span>
+                            <span class="tag">Probiotic & Prebiotic Intervention</span>
+                            <span class="tag">Gut Microbiota</span>
+                            <span class="tag">Child Health</span>
+                            <span class="tag">Nutritional Recovery</span>
+                            <span class="tag">Clinical Trials</span>
+                            <span class="tag">Epidemiology</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Skills Section -->
+                    <div class="about-card">
+                        <h3 class="section-title">Skills</h3>
+                        
+                        <div class="sub-section">
+                            <h4 class="sub-section-title">
+                                <i class="fas fa-microscope"></i>
+                                Research Skills
+                            </h4>
+                            <ul class="list">
+                                <li>Clinical Trial Design & Implementation</li>
+                                <li>Epidemiological Research Methods</li>
+                                <li>Data Collection & Management</li>
+                                <li>Statistical Analysis</li>
+                                <li>Scientific Writing & Publication</li>
+                                <li>Qualitative Research</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="sub-section">
+                            <h4 class="sub-section-title">
+                                <i class="fas fa-laptop-code"></i>
+                                Technical Skills
+                            </h4>
+                            <ul class="list">
+                                <li>Statistical Software (SPSS, STATA, R)</li>
+                                <li>Research Protocol Development</li>
+                                <li>Systematic Review & Meta-analysis</li>
+                                <li>Literature Search & Management</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="sub-section">
+                            <h4 class="sub-section-title">
+                                <i class="fas fa-language"></i>
+                                Language Skills
+                            </h4>
+                            <ul class="list">
+                                <li>Bengali (Native)</li>
+                                <li>English (Fluent)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="page-header">
+            <div class="container">
+                <h1>Featured Projects</h1>
+            </div>
+        </div>
+        <div class="container">
+            <!-- Project 1 -->
+            <div class="project">
+                <div class="project-header">
+                    <h3 class="project-title">Tebipenem Pivoxil Trial</h3>
+                </div>
+                <div class="project-content">
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-microscope"></i>
+                            Study Details
+                        </h4>
+                        <p>A randomized non-inferiority trial protocol evaluating tebipenem pivoxil as an alternative to ceftriaxone for clinically non-responding children with shigellosis. This research addresses the growing challenge of antibiotic resistance in gram-negative bacteria, particularly Shigella, which causes significant mortality among children worldwide.</p>
+                        <a href="https://www.openlabfoundation.org/research_project_detail.php?project=81" class="external-link" target="_blank">
+                            View Project Details <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-user-md"></i>
+                            My Role
+                        </h4>
+                        <ul class="bullet-list">
+                            <li><strong>Co-Principal Investigator (Co-PI)</strong> for the Bangladesh site</li>
+                            <li>Leading implementation of the clinical trial protocol</li>
+                            <li>Supervising data collection and participant monitoring</li>
+                            <li>Coordinating with multi-country research team</li>
+                            <li>Contributing to safety monitoring and pharmacokinetic analysis</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-file-alt"></i>
+                            Associated Publications
+                        </h4>
+                        <p>Nuzhat S, Islam MR, Bashar SJ, Das S, Amin R, Qadri F, Khanam F, Ahmed D, Pavlinac PB, Zhang CX, Arnold SL. (2024). Pharmacokinetics of tebipenem pivoxil used in children suffering from shigellosis: a pilot study in Bangladesh. <i>Scientific Reports</i>, 14(1):31965.</p>
+                        <p>Nuzhat S, Islam MR, Das S, Bashar SJ, Pavlinac PB, Arnold SL, Newlands A, Gibson R, Alvaro EF, Addo J, Khanam F. (2025). Tebipenem pivoxil as an alternative to ceftriaxone for clinically non-responding children with shigellosis: a randomised non-inferiority trial protocol. <i>BMJ open</i>, 15(2):e088449.</p>
+                        <a href="#" class="publication-link">View All Publications <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="project">
+                <div class="project-header">
+                    <h3 class="project-title">Qualitative Study to assess Healthcare Providers' KAP on the management of SAM</h3>
+                </div>
+                <div class="project-content">
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-microscope"></i>
+                            Study Details
+                        </h4>
+                        <p>Severe acute malnutrition (SAM) remains a major contributor to global child mortality each year. Adherence to guideline-based management protocols can significantly reduce these deaths. Nonetheless, case-fatality rates in resource-constrained facilities continue to be high despite the introduction of standard guidelines. This persistent burden may be attributed to inadequate knowledge and inappropriate management practices among healthcare providers. The qualitative study aimed to assess the knowledge, attitude, and practice of healthcare providers concerning the facility-based management of children with SAM in Bangladesh.</p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-user-md"></i>
+                            My Role
+                        </h4>
+                        <ul class="bullet-list">
+                            <li><strong>Principal Investigator</strong> of the project</li>
+                            <li>Implemented the whole study in six districts</li>
+                            <li>Conducted In-depth Interviews, Key Informant Interviews, Facility Observation</li>
+                            <li>Analyzed, interpreted data and published manuscripts</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-file-alt"></i>
+                            Associated Publications
+                        </h4>
+                        <p>Islam MR, Fahim SM, Rasul MG, Raihan MJ, Ali NM, Bulbul MM, Ahmed T. Health care providers' knowledge, attitude, and practice regarding facility-based management of children with severe acute malnutrition in Bangladesh. <i>Food and nutrition bulletin</i>. 2022 Dec;43(4):465-78.</p>
+                        <p>Fahim SM, Islam MR, Rasul MG, Raihan MJ, Ali NM, Bulbul MM, Ahmed T. A qualitative assessment of facility readiness and barriers to the facility-based management of childhood severe acute malnutrition in the public healthcare settings in Bangladesh. <i>Public Health Nutrition</i>. 2022 Nov;25(11):2971-82.</p>
+                        <a href="#" class="publication-link">View All Publications <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 3 -->
+            <div class="project">
+                <div class="project-header">
+                    <h3 class="project-title">SYNERGIE Trial: Probiotic & Prebiotic Intervention</h3>
+                </div>
+                <div class="project-content">
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-microscope"></i>
+                            Study Details
+                        </h4>
+                        <p>Severe acute malnutrition (SAM) is a major global public health problem with disrupted gut microbiota and chronic inflammation. Traditional nutritional rehabilitation approaches often fail to fully restore gut health in affected infants.</p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-user-md"></i>
+                            My Role
+                        </h4>
+                        <ul class="bullet-list">
+                            <li>Active researcher in the SYNERGIE trial investigating probiotic and prebiotic intervention</li>
+                            <li>Contributed to study design and implementation</li>
+                            <li>Participated in data collection and analysis</li>
+                            <li>Co-authored key publications resulting from the project</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-file-alt"></i>
+                            Associated Publications
+                        </h4>
+                        <p>Barratt MJ, et al. (2022). Bifidobacterium infantis treatment promotes weight gain in Bangladeshi infants with severe acute malnutrition. <i>Science Translational Medicine</i>, 14(640):eabk1107.</p>
+                        <p>Nuzhat S, et al. (2023). Effects of probiotic and synbiotic supplementation on ponderal and linear growth in severely malnourished young infants in a randomized clinical trial. <i>Scientific Reports</i>, 13(1):1845.</p>
+                        <a href="#" class="publication-link">View All Publications <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 4 -->
+            <div class="project">
+                <div class="project-header">
+                    <h3 class="project-title">CONSTELLATION Study</h3>
+                </div>
+                <div class="project-content">
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-microscope"></i>
+                            Study Details
+                        </h4>
+                        <p>Undernutrition remains a significant challenge in low-resource settings, with limited effective interventions for improving growth outcomes in vulnerable infants. Building on findings from the SYNERGIE trial, there was a need to evaluate Bifidobacterium supplementation in a larger, multi-country context.</p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-user-md"></i>
+                            My Role
+                        </h4>
+                        <ul class="bullet-list">
+                            <li>Bangladesh site investigator for the Gates Medical Research Institute funded project</li>
+                            <li>Coordinating study implementation in Bangladesh</li>
+                            <li>Managing local research team and data collection</li>
+                            <li>Contributing to cross-country analysis and reporting</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-file-alt"></i>
+                            Study Details
+                        </h4>
+                        <p><strong>Title:</strong> A Phase 3, randomized, double-blind, placebo-controlled study to evaluate the effect of Bi-26 (strain of Bifidobacterium longum, B. infantis) supplementation versus placebo on weight gain in underweight infants.</p>
+                        <p><strong>Funding:</strong> Gates Medical Research Institute</p>
+                        <p><strong>Duration:</strong> 2023-2025</p>
+                        <p><strong>Countries:</strong> Bangladesh, Pakistan, Tanzania, and Kenya</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 5 -->
+            <div class="project">
+                <div class="project-header">
+                    <h3 class="project-title">L-Carnitine Supplementation Study</h3>
+                </div>
+                <div class="project-content">
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-microscope"></i>
+                            Study Details
+                        </h4>
+                        <p>Severe acute malnutrition (SAM) and environmental enteric dysfunction (EED) are highly prevalent among children in resource-limited countries like Bangladesh. L-carnitine may play a role in improving growth and ameliorating EED among nutritionally vulnerable children.</p>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-user-md"></i>
+                            My Role
+                        </h4>
+                        <ul class="bullet-list">
+                            <li>Co-Investigator of the randomized controlled trial</li>
+                            <li>Contributed to study protocol development</li>
+                            <li>Supervised data collection and participant monitoring</li>
+                            <li>Analyzed results and contributed to manuscript preparation</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="project-section">
+                        <h4 class="section-title">
+                            <i class="fas fa-file-alt"></i>
+                            Associated Publications
+                        </h4>
+                        <p>Alam J, et al. (2022). Role of L-Carnitine supplementation on rate of weight gain and biomarkers of Environmental Enteric Dysfunction in children with severe acute malnutrition: A protocol for a double-blinded randomized controlled trial. <i>Plos one</i>, 17(9):e0275291.</p>
+                        <p>Alam J, et al. (2024). Effects of L-Carnitine Supplementation on the Rate of Weight Gain and Biomarkers of Environmental Enteric Dysfunction in Children with Severe Acute Malnutrition: A Double-Blind Randomized Controlled Clinical Trial. <i>The Journal of Nutrition</i>.</p>
+                        <a href="#" class="publication-link">View All Publications <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Publications Section -->
+    <section id="publications" class="publications-section">
+        <div class="container">
+            <h2 class="section-title">Publications</h2>
+            <!-- Controls Section -->
+            <div class="controls">
+                <div class="search-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" class="search-input" placeholder="Search publications by keyword...">
+                </div>
+                <div class="filter-container">
+                    <select class="filter-select">
+                        <option value="all">All Years</option>
+                        <option value="2025">2025</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                        <option value="2021">2021</option>
+                        <option value="older">Older</option>
+                    </select>
+                </div>
+            </div>
+            
+            <!-- Publications List -->
+            <div class="publications-list">
+                <!-- Publication 1 -->
+                <div class="publication-item">
+                    <div class="year-badge">2021</div>
+                    <h3 class="publication-title">Antibiotic exposure among young infants suffering from diarrhoea in Bangladesh</h3>
+                    <p class="publication-authors">Islam MR, Nuzhat S, Fahim SM, Palit P, Flannery RL, Kyle DJ, Mahfuz M, Islam MM, Sarker SA, Ahmed T.</p>
+                    <p class="publication-journal">Journal of paediatrics and child health. 2021 Mar;57(3):395-402</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1111/jpc.15233" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8048795/" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1111/jpc.15233" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 2 -->
+                <div class="publication-item">
+                    <div class="year-badge">2022</div>
+                    <h3 class="publication-title">Health care providers' knowledge, attitude, and practice regarding facility-based management of children with severe acute malnutrition in Bangladesh</h3>
+                    <p class="publication-authors">Islam MR, Fahim SM, Rasul MG, Raihan MJ, Ali NM, Bulbul MM, Ahmed T.</p>
+                    <p class="publication-journal">Food and nutrition bulletin. 2022 Dec;43(4):465-78</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1177/03795721221116710" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1177/03795721221116710" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1177/03795721221116710" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 3 -->
+                <div class="publication-item">
+                    <div class="year-badge">2023</div>
+                    <h3 class="publication-title">Inpatient morbidity and mortality of severely underweight children was comparable to that of severely wasted children in Dhaka, Bangladesh</h3>
+                    <p class="publication-authors">Islam MR, Nuzhat S, Alam J, Huq S, Chisti MJ, Ahmed T.</p>
+                    <p class="publication-journal">The American journal of tropical medicine and hygiene. 2023 Aug 14;109(3):698</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.4269/ajtmh.23-0137" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10484262/" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.4269/ajtmh.23-0137" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 4 -->
+                <div class="publication-item">
+                    <div class="year-badge">2025</div>
+                    <h3 class="publication-title">Coexisting forms of malnutrition among under-5 children in Bangladesh: results from 2012 to 13 and 2019 Multiple Indicator Cluster Surveys</h3>
+                    <p class="publication-authors">Islam MR, Al Fidah MF, Rahman MM, Ahmed T, Nuzhat S.</p>
+                    <p class="publication-journal">Public Health Nutrition. 2025 Jan;28(1):e84</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1017/S1368980025000448" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12100559/" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1017/S1368980025000448" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 5 -->
+                <div class="publication-item">
+                    <div class="year-badge">2025</div>
+                    <h3 class="publication-title">Maternal perception, barriers, and facilitators regarding oral rehydration salt solution in diarrhoeal disease: A qualitative study in Bangladesh</h3>
+                    <p class="publication-authors">Islam MR, Al Fidah MF, Paul S, Nesa MU, Giri S, Bashar SJ, Kawser CA, Ahmed T, Nuzhat S.</p>
+                    <p class="publication-journal">PLoS One. 2025 Jun 3;20(6):e0325386</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1371/journal.pone.0325386" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12132974/" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1371/journal.pone.0325386" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 6 -->
+                <div class="publication-item">
+                    <div class="year-badge">2025</div>
+                    <h3 class="publication-title">Qualitative approach to assess maternal knowledge, attitude and practice regarding oral rehydration solution preparation and administration among under-5 children suffering from diarrhoea in Dhaka, Bangladesh</h3>
+                    <p class="publication-authors">Islam MR, Al Fidah MF, Bashar SJ, Amin R, Paul S, Kawser CA, Ahmed T, Nuzhat S.</p>
+                    <p class="publication-journal">BMJ Paediatrics Open. 2025 Aug 20;9(1):e003577</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1136/bmjpo-2025-003577" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12366593/" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1136/bmjpo-2025-003577" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 7 -->
+                <div class="publication-item">
+                    <div class="year-badge">2022</div>
+                    <h3 class="publication-title">Bifidobacterium infantis treatment promotes weight gain in Bangladeshi infants with severe acute malnutrition</h3>
+                    <p class="publication-authors">Barratt MJ, Nuzhat S, Ahsan K, Frese SA, Arzamasov AA, Sarker SA, Islam MM, Palit P, Islam MR, Hibberd MC, Nakshatri S.</p>
+                    <p class="publication-journal">Science translational medicine. 2022 Apr 13;14(640):eabk1107</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1126/scitranslmed.abk1107" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9516695/" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1126/scitranslmed.abk1107" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 8 -->
+                <div class="publication-item">
+                    <div class="year-badge">2023</div>
+                    <h3 class="publication-title">Effects of probiotic and synbiotic supplementation on ponderal and linear growth in severely malnourished young infants in a randomized clinical trial</h3>
+                    <p class="publication-authors">Nuzhat S, Hasan ST, Palit P, Islam MR, Mahfuz M, Islam MM, Alam MA, Flannery RL, Kyle DJ, Sarker SA, Ahmed T.</p>
+                    <p class="publication-journal">Scientific Reports. 2023 Feb 1;13(1):1845</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1038/s41598-023-29095-w" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9890433/" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1038/s41598-023-29095-w" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 9 -->
+                <div class="publication-item">
+                    <div class="year-badge">2022</div>
+                    <h3 class="publication-title">A qualitative assessment of facility readiness and barriers to the facility-based management of childhood severe acute malnutrition in the public healthcare settings in Bangladesh</h3>
+                    <p class="publication-authors">Fahim SM, Islam MR, Rasul MG, Raihan MJ, Ali NM, Bulbul MM, Ahmed T.</p>
+                    <p class="publication-journal">Public Health Nutrition. 2022 Nov;25(11):2971-82</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1017/S1368980022002014" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9991555/" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1017/S1368980022002014" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 10 -->
+                <div class="publication-item">
+                    <div class="year-badge">2020</div>
+                    <h3 class="publication-title">Diarrhoeal children with concurrent severe wasting and stunting compared to severe wasting or severe stunting</h3>
+                    <p class="publication-authors">Nuzhat S, Shahunja KM, Shahid AS, Khan SH, Islam SB, Islam MR, Ahmed T, Chisti MJ, Hossain MI, Faruque AS.</p>
+                    <p class="publication-journal">Tropical Medicine & International Health. 2020 Aug;25(8):928-35</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1111/tmi.13446" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1111/tmi.13446" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1111/tmi.13446" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 11 -->
+                <div class="publication-item">
+                    <div class="year-badge">2025</div>
+                    <h3 class="publication-title">Community-level expenses for under-5 diarrhoeal cases prior to reporting at Dhaka Hospital: A cross-sectional analysis in Bangladesh</h3>
+                    <p class="publication-authors">Al Fidah MF, Islam MR, Rahman MM, Chisti MJ, Faruque AS, Ahmed T, Nuzhat S.</p>
+                    <p class="publication-journal">Clinical Epidemiology and Global Health. 2025 Jan 1;31:101846</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1016/j.cegh.2024.101846" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1016/j.cegh.2024.101846" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1016/j.cegh.2024.101846" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 12 -->
+                <div class="publication-item">
+                    <div class="year-badge">2022</div>
+                    <h3 class="publication-title">Association of human milk oligosaccharides and nutritional status of young infants among Bangladeshi mother–infant dyads</h3>
+                    <p class="publication-authors">Nuzhat S, Palit P, Mahfuz M, Islam MR, Hasan ST, Islam MM, Sarker SA, Kyle DJ, Flannery RL, Vinjamuri A, Lebrilla CB.</p>
+                    <p class="publication-journal">Scientific Reports. 2022 Jun 8;12(1):9456</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1038/s41598-022-13547-8" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1038/s41598-022-13547-8" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1038/s41598-022-13547-8" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 13 -->
+                <div class="publication-item">
+                    <div class="year-badge">2024</div>
+                    <h3 class="publication-title">Effects of L-carnitine supplementation on the rate of weight gain and biomarkers of environmental enteric dysfunction in children with severe acute malnutrition: a double-blind randomized controlled clinical trial</h3>
+                    <p class="publication-authors">Alam J, Fahim SM, Islam MR, Alam MA, Gazi MA, Ahmed T.</p>
+                    <p class="publication-journal">The Journal of Nutrition. 2024 Mar 1;154(3):949-61</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1016/j.tjnut.2024.01.031" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1016/j.tjnut.2024.01.031" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1016/j.tjnut.2024.01.031" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 14 -->
+                <div class="publication-item">
+                    <div class="year-badge">2022</div>
+                    <h3 class="publication-title">Role of L-Carnitine supplementation on rate of weight gain and biomarkers of Environmental Enteric Dysfunction in children with severe acute malnutrition: A protocol for a double-blinded randomized controlled trial</h3>
+                    <p class="publication-authors">Alam J, Islam MR, Fahim SM, Gazi MA, Ahmed T.</p>
+                    <p class="publication-journal">Plos one. 2022 Sep 30;17(9):e0275291</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1371/journal.pone.0275291" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1371/journal.pone.0275291" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1371/journal.pone.0275291" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 15 -->
+                <div class="publication-item">
+                    <div class="year-badge">2022</div>
+                    <h3 class="publication-title">Exploratory analysis of selected components of the mTOR pathway reveals potentially crucial associations with childhood malnutrition</h3>
+                    <p class="publication-authors">Palit P, Gazi MA, Das S, Hasan MM, Noor Z, Ferdous J, Alam MA, Nuzhat S, Islam MR, Mahfuz M, Haque R.</p>
+                    <p class="publication-journal">Nutrients. 2022 Apr 12;14(8):1612</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.3390/nu14081612" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.3390/nu14081612" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.3390/nu14081612" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 16 -->
+                <div class="publication-item">
+                    <div class="year-badge">2021</div>
+                    <h3 class="publication-title">Use of TaqMan array cards to investigate the aetiological agents of diarrhoea among young infants with severe acute malnutrition</h3>
+                    <p class="publication-authors">Palit P, Nuzhat S, Khan SS, Gazi MA, Islam MR, Islam MO, Mahfuz M, Liu J, Houpt ER, Haque R, Ahmed T.</p>
+                    <p class="publication-journal">Tropical Medicine & International Health. 2021 Dec;26(12):1659-67</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1111/tmi.13677" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1111/tmi.13677" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1111/tmi.13677" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 17 -->
+                <div class="publication-item">
+                    <div class="year-badge">2025</div>
+                    <h3 class="publication-title">Trends in preventive practices against diarrhoeal disease among under-five children: experience from the largest diarrhoeal disease hospital in Bangladesh</h3>
+                    <p class="publication-authors">Rahman AM, Islam MR, Bashar SJ, Al Fidah MF, Amin R, Rahman MM, Faruque AS, Chisti MJ, Ahmed T, Nuzhat S.</p>
+                    <p class="publication-journal">BMJ Paediatrics Open. 2025 Apr 8;9(1):e003259</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1136/bmjpo-2024-003259" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1136/bmjpo-2024-003259" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1136/bmjpo-2024-003259" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 18 -->
+                <div class="publication-item">
+                    <div class="year-badge">2025</div>
+                    <h3 class="publication-title">Maternal knowledge, attitude and practice regarding commercial oral rehydration salt solution: experience from a diarrhoeal disease hospital in Bangladesh</h3>
+                    <p class="publication-authors">Nuzhat S, Islam MR, Al Fidah MF, Islam SB, Rahman MM, Paul S, Nesa MU, Chowdhury D, Nabi SF, Awn AM, Khan LA.</p>
+                    <p class="publication-journal">BMJ Paediatrics Open. 2025 Feb 8;9(1):e003299</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1136/bmjpo-2024-003299" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1136/bmjpo-2024-003299" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1136/bmjpo-2024-003299" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 19 -->
+                <div class="publication-item">
+                    <div class="year-badge">2025</div>
+                    <h3 class="publication-title">Cost of diarrhoea: a household perspective from seven countries in the Global Enteric Multicentre Study (GEMS)</h3>
+                    <p class="publication-authors">Al Fidah MF, Islam MR, Amin R, Nuzhat S, Ahmed T, Faruque ASG.</p>
+                    <p class="publication-journal">BMJ Paediatr Open. 2025 Jul 16;9(1):e003622</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1136/bmjpo-2024-003622" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1136/bmjpo-2024-003622" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1136/bmjpo-2024-003622" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 20 -->
+                <div class="publication-item">
+                    <div class="year-badge">2024</div>
+                    <h3 class="publication-title">Antibiotic use prior to attending a large diarrheal disease hospital among preschool children suffering from bloody or non-bloody diarrhea: A cross-sectional study conducted in Bangladesh</h3>
+                    <p class="publication-authors">Bashar SJ, Islam MR, Nuzhat S, Amin R, Rahman MM, Pavlinac PB, Arnold SL, Newlands A, Ahmed T, Chisti MJ.</p>
+                    <p class="publication-journal">Plos one. 2024 Nov 26;19(11):e0314325</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1371/journal.pone.0314325" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1371/journal.pone.0314325" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1371/journal.pone.0314325" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 21 -->
+                <div class="publication-item">
+                    <div class="year-badge">2024</div>
+                    <h3 class="publication-title">Protection of staff and families during COVID-19 pandemic: experience from a research institute in Bangladesh</h3>
+                    <p class="publication-authors">Nuzhat S, Abdullah F, Islam MR, Alam B, Khan AI, Chisti MJ, Ahmed T.</p>
+                    <p class="publication-journal">The Lancet Regional Health-Southeast Asia. 2024 Mar 1;22</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1016/j.lansea.2024.100380" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1016/j.lansea.2024.100380" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1016/j.lansea.2024.100380" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 22 -->
+                <div class="publication-item">
+                    <div class="year-badge">2025</div>
+                    <h3 class="publication-title">Minimum acceptable diet and undernutrition in Bangladesh: evidence from Multiple Indicator Cluster Survey 2019</h3>
+                    <p class="publication-authors">Al Fidah MF, Islam MR, Ahmed T, Nuzhat S.</p>
+                    <p class="publication-journal">Clinical Epidemiology and Global Health. 2025 Jul 19:102140</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1016/j.cegh.2024.102140" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1016/j.cegh.2024.102140" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1016/j.cegh.2024.102140" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 23 -->
+                <div class="publication-item">
+                    <div class="year-badge">2025</div>
+                    <h3 class="publication-title">Tebipenem pivoxil as an alternative to ceftriaxone for clinically non-responding children with shigellosis: a randomised non-inferiority trial protocol</h3>
+                    <p class="publication-authors">Nuzhat S, Islam MR, Das S, Bashar SJ, Pavlinac PB, Arnold SL, Newlands A, Gibson R, Alvaro EF, Addo J, Khanam F.</p>
+                    <p class="publication-journal">BMJ open. 2025 Feb 1;15(2):e088449</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1136/bmjopen-2024-088449" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1136/bmjopen-2024-088449" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1136/bmjopen-2024-088449" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+                
+                <!-- Publication 24 -->
+                <div class="publication-item">
+                    <div class="year-badge">2024</div>
+                    <h3 class="publication-title">Pharmacokinetics of tebipenem pivoxil used in children suffering from shigellosis: a pilot study in Bangladesh</h3>
+                    <p class="publication-authors">Nuzhat S, Islam MR, Bashar SJ, Das S, Amin R, Qadri F, Khanam F, Ahmed D, Pavlinac PB, Zhang CX, Arnold SL.</p>
+                    <p class="publication-journal">Scientific Reports. 2024 Dec 30;14(1):31965</p>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1038/s41598-024-31965-0" class="publication-link"><i class="fas fa-file-alt"></i>DOI</a>
+                        <a href="https://doi.org/10.1038/s41598-024-31965-0" class="publication-link"><i class="fas fa-file-pdf"></i>PDF</a>
+                        <a href="https://doi.org/10.1038/s41598-024-31965-0" class="publication-link"><i class="fas fa-external-link-alt"></i>Link</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Peer Review Section -->
+            <div class="peer-review">
+                <h3 class="text-xl font-semibold mb-3">Peer Review Activities</h3>
+                <p>I have served as a peer reviewer for several prestigious journals in public health and epidemiology, contributing to the scientific community by evaluating manuscript quality and providing constructive feedback to authors.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="card">
+                <h3 class="card-title">
+                    <i class="fas fa-address-card"></i>
+                    Get in Touch
+                </h3>
+                <p>I am open to discussing research collaborations, speaking opportunities, and mentoring. Please feel free to reach out.</p>
+                
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:ridwan.islam@icddrb.org">ridwan.islam@icddrb.org</a>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <a href="https://www.linkedin.com/in/md-ridwan-islam-b70b29b0/" target="_blank">LinkedIn Profile</a>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Nutrition Research Division, icddr,b</span>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-building"></i>
+                    <span>Dhaka, Bangladesh</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Call to Action Section -->
+    <section class="cta">
+        <div class="container">
+            <p class="cta-text">Interested in my work or a potential collaboration? Get in Touch</p>
+            <a href="#contact" class="btn">Contact Me <i class="fas fa-envelope"></i></a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>© 2025 Md Ridwan Islam. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Search functionality
+        document.querySelector('.search-input').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            const publications = document.querySelectorAll('.publication-item');
+            
+            publications.forEach(publication => {
+                const title = publication.querySelector('.publication-title').textContent.toLowerCase();
+                const authors = publication.querySelector('.publication-authors').textContent.toLowerCase();
+                const journal = publication.querySelector('.publication-journal').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || authors.includes(searchTerm) || journal.includes(searchTerm)) {
+                    publication.style.display = 'block';
+                } else {
+                    publication.style.display = 'none';
+                }
+            });
+        });
+        
+        // Filter functionality
+        document.querySelector('.filter-select').addEventListener('change', function(e) {
+            const selectedYear = e.target.value;
+            const publications = document.querySelectorAll('.publication-item');
+            
+            publications.forEach(publication => {
+                const yearBadge = publication.querySelector('.year-badge').textContent;
+                
+                if (selectedYear === 'all' || yearBadge === selectedYear) {
+                    publication.style.display = 'block';
+                } else if (selectedYear === 'older' && parseInt(yearBadge) < 2021) {
+                    publication.style.display = 'block';
+                } else {
+                    publication.style.display = 'none';
+                }
+            });
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
